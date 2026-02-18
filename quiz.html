@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Quiz App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="quiz-box">
+    <h2 id="question">Question</h2>
+
+    <div class="options">
+        <button onclick="selectAnswer(0)" id="opt0"></button>
+        <button onclick="selectAnswer(1)" id="opt1"></button>
+        <button onclick="selectAnswer(2)" id="opt2"></button>
+        <button onclick="selectAnswer(3)" id="opt3"></button>
+    </div>
+
+    <p id="msg"></p>
+    <button class="next-btn" onclick="nextQuestion()">Next</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
